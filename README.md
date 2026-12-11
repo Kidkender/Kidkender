@@ -60,7 +60,7 @@ Fullstack developer building production-grade backends and scalable web apps. St
 ## 📝 Latest Posts
 
 <!-- BLOG-POST-LIST:START -->
-- [What actually breaks the day RSA-2048 falls](https://dev.to/kidkender/what-actually-breaks-the-day-rsa-2048-falls-2251)
+- [Two visually identical strings, 3x the LLM token bill: the NFC vs NFD trap](https://dev.to/kidkender/two-visually-identical-strings-3x-the-llm-token-bill-the-nfc-vs-nfd-trap-3444)
 - [Your agent remembers things that never happened](https://dev.to/kidkender/your-agent-remembers-things-that-never-happened-53bg)
 - [Stale responses in Redux Toolkit: the requestId guard you probably need](https://dev.to/kidkender/stale-responses-in-redux-toolkit-the-requestid-guard-you-probably-need-3mam)
 - [4 concurrency bugs I found reviewing my own Go service](https://dev.to/kidkender/4-concurrency-bugs-i-found-reviewing-my-own-go-service-44hc)
