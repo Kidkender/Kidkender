@@ -60,11 +60,11 @@ Fullstack developer building production-grade backends and scalable web apps. St
 ## 📝 Latest Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [My agent scored all 10 jobs, then submitted an empty list. The status said success.](https://dev.to/kidkender/my-agent-scored-all-10-jobs-then-submitted-an-empty-list-the-status-said-success-3al7)
 - [I traced my job-hunting agent with Sentry. The trace argued with every fix.](https://dev.to/kidkender/i-traced-my-job-hunting-agent-with-sentry-the-trace-argued-with-every-fix-3nbh)
 - [My agent&#39;s PR passed every test. A human still found the bug.](https://dev.to/kidkender/my-agents-pr-passed-every-test-a-human-still-found-the-bug-2jom)
 - [Two visually identical strings, 3x the LLM token bill: the NFC vs NFD trap](https://dev.to/kidkender/two-visually-identical-strings-3x-the-llm-token-bill-the-nfc-vs-nfd-trap-3444)
 - [Your agent remembers things that never happened](https://dev.to/kidkender/your-agent-remembers-things-that-never-happened-53bg)
-- [Stale responses in Redux Toolkit: the requestId guard you probably need](https://dev.to/kidkender/stale-responses-in-redux-toolkit-the-requestid-guard-you-probably-need-3mam)
 <!-- BLOG-POST-LIST:END -->
 
 ## 📈 GitHub Stats
